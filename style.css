@@ -1,0 +1,19 @@
+h3 {
+    background-color:red;
+
+}
+body{
+    background-image:url(golden-retriever-tongue-out.jpg)
+}
+#d1{
+    width: 200px;
+    height: 200px;
+    border:1px solid black ;
+    background:linear-gradient(to right,pink,red)
+}
+#d2{
+    width: 200px;
+    height: 200px;
+    border:1px solid black ;
+    background:radial-gradient(pink,red,yellow)
+}
